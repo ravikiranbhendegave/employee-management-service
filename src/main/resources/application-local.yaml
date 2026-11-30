@@ -1,6 +1,6 @@
 spring:
   application:
-    name: employee-management
+    name: employee-management-local
 
   datasource:
     # Use following line to build and run application with Mysql database on localhost
@@ -33,4 +33,12 @@ management:
   endpoint:
     health:
       show-details: always
+
+app:
+  security:
+    jwt:
+      secret: ${JWT_SECRET}
+  bootstrap-admin:
+    username: ${ADMIN_USERNAME:}
+    password: ${ADMIN_PASSWORD:}
 
